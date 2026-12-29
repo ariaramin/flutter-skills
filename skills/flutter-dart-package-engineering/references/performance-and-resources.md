@@ -1,6 +1,6 @@
 # Performance and resources
 
-Performance discipline for code shipped inside other people's apps. Every claim below is labeled: **documented** (official docs state the behavior), **measure-first** (benefit depends on the consumer workload), or **convention**. Strength labels per SKILL.md §1.
+Performance discipline for code shipped inside other people's apps. Every claim below is labeled: **documented** (official docs state the behavior), **measure-first** (benefit depends on the consumer workload), or **convention**.
 
 ## Principles
 

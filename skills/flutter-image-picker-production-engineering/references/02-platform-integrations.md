@@ -4,10 +4,10 @@
 
 - [17. Android implementation](#17-android-implementation)
 - [18. Android Photo Picker](#18-android-photo-picker)
-- [19. Android URI lifetime versus `image_picker`](#19-android-uri-lifetime-versus-imagepicker)
+- [19. Android URI lifetime versus `image_picker`](#19-android-uri-lifetime-versusimage_picker)
 - [20. Android lost-data recovery](#20-android-lost-data-recovery)
 - [21. Production Android lost-data helper](#21-production-android-lost-data-helper)
-- [22. Android `launchMode`](#22-android-launchmode)
+- [22. Android `launchMode`](#22-androidlaunchmode)
 - [23. Android permissions](#23-android-permissions)
     - [Camera nuance](#camera-nuance)
     - [Rule](#rule)

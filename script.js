@@ -8,7 +8,7 @@ const categories = [
   { id: 'platform', name: 'Networking, navigation, and platform capabilities', short: 'Platform', icon: '⇄', description: 'HTTP, routing, links, web content, and device permissions.' },
   { id: 'storage', name: 'Storage and dependency injection', short: 'Storage', icon: '▤', description: 'Databases, files, persisted state, and dependency lifetimes.' },
   { id: 'security', name: 'Security', short: 'Security', icon: '⬡', description: 'Credentials, application security, and release hardening.' },
-  { id: 'testing', name: 'Testing and delivery', short: 'Testing', icon: '✓', description: 'What to prove before a release goes out.' },
+  { id: 'testing', name: 'Testing and delivery', short: 'Delivery', icon: '✓', description: 'Release testing, product positioning, and app store listings.' },
 ];
 
 const skills = [
@@ -52,7 +52,7 @@ const skills = [
     "slug": "senior-flutter-architecture",
     "group": "foundations",
     "mark": "SA",
-    "description": "production Flutter/Dart architecture with explicit trade-offs",
+    "description": "Flutter feature boundaries, dependency direction, state ownership and modularization",
     "featured": true
   },
   {
@@ -60,7 +60,7 @@ const skills = [
     "slug": "flutter-plugin-style-architecture",
     "group": "foundations",
     "mark": "PA",
-    "description": "compile-time assembled, contract-driven modular architecture, lifecycle orchestration, and cross-platform capability abstraction"
+    "description": "compiled-in feature extensions, host contracts and reversible registration"
   },
   {
     "name": "Design patterns",
@@ -74,14 +74,14 @@ const skills = [
     "slug": "senior-mobile-architecture",
     "group": "foundations",
     "mark": "SM",
-    "description": "architecture reviews and refactoring across iOS, Android, and cross-platform apps"
+    "description": "shared policy and platform trade-offs across native and cross-platform mobile clients"
   },
   {
     "name": "Flutter production engineering",
     "slug": "flutter-production-engineering",
     "group": "foundations",
     "mark": "PE",
-    "description": "architecture, performance, scalability, cross-platform behavior, testing, profiling, and maintainability",
+    "description": "cross-layer Flutter reliability fixes, behavior-preserving refactors and staged migrations",
     "featured": true
   },
   {
@@ -131,7 +131,7 @@ const skills = [
     "slug": "flutter-mobile-development",
     "group": "foundations",
     "mark": "MD",
-    "description": "practical Flutter delivery across app structure, UI, state, platform, testing, and release work"
+    "description": "everyday Flutter screens, layout fixes, form interactions, local state and Cubit features"
   },
   {
     "name": "Figma to Flutter",
@@ -300,28 +300,28 @@ const skills = [
     "slug": "flutter-expert-tips",
     "group": "performance",
     "mark": "ET",
-    "description": "practical implementation, debugging, refactoring, and modernization"
+    "description": "evaluating Dart idioms, inherited snippets and deprecated Flutter advice"
   },
   {
     "name": "Flutter concurrency, memory & performance",
     "slug": "flutter-concurrency-memory-performance",
     "group": "performance",
     "mark": "CM",
-    "description": "isolates, async workflows, lifecycle management, and resource efficiency"
+    "description": "CPU-bound work, isolate transfers, backpressure and allocation spikes"
   },
   {
     "name": "Flutter caching",
     "slug": "flutter-caching-engineering",
     "group": "performance",
     "mark": "CA",
-    "description": "cache policy, invalidation, offline data, HTTP freshness, and resource bounds"
+    "description": "app-level cache ownership, derived values, eviction and invalidation"
   },
   {
     "name": "Mobile API caching",
     "slug": "mobile-api-caching",
     "group": "performance",
     "mark": "MA",
-    "description": "cache strategy, HTTP semantics, offline synchronization, and account isolation for iOS, Android, Flutter, React Native, and Kotlin Multiplatform"
+    "description": "HTTP response freshness, validators, offline synchronization and account isolation"
   },
   {
     "name": "Mobile app shrinking & release optimization",
@@ -335,14 +335,14 @@ const skills = [
     "slug": "flutter-performance-jank-optimization",
     "group": "performance",
     "mark": "JO",
-    "description": "profiling and fixing dropped frames, slow scrolling, and latency"
+    "description": "diagnosing unexplained frame drops, startup stalls and latency regressions"
   },
   {
     "name": "Flutter UI performance",
     "slug": "flutter-ui-performance-engineering",
     "group": "performance",
     "mark": "UP",
-    "description": "frame-budget analysis, rebuild, layout, paint, and raster optimization, and production profiling",
+    "description": "targeted rendering analysis of build, layout, paint, scrolling and compositing",
     "featured": true
   },
   {
@@ -521,6 +521,13 @@ const skills = [
     "group": "testing",
     "mark": "TB",
     "description": "release-ready test selection using the \"34 Test Before Deploy\" taxonomy"
+  },
+  {
+    "name": "Product intelligence and ASO",
+    "slug": "product-intelligence-aso",
+    "group": "testing",
+    "mark": "PI",
+    "description": "evidence-backed product positioning, web SEO, and localized Google Play and App Store listings"
   }
 ];
 

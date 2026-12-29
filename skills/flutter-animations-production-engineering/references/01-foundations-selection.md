@@ -4,14 +4,14 @@ Source lines 1–349 from the supplied research guide.
 
 ## Contents
 
-- [`skill.md` — Production-Grade Flutter Motion with `animations`](#skillmd-production-grade-flutter-motion-with-animations)
+- [`skill.md` — Production-Grade Flutter Motion with `animations`](#skillmd-production-grade-flutter-motion-withanimations)
   - [1. Purpose](#1-purpose)
 - [2. Research baseline and version contract](#2-research-baseline-and-version-contract)
 - [3. AI coding-agent operating rules](#3-ai-coding-agent-operating-rules)
 - [4. Repository reconnaissance](#4-repository-reconnaissance)
 - [5. Package scope](#5-package-scope)
-- [6. When `animations` is the correct abstraction](#6-when-animations-is-the-correct-abstraction)
-- [7. `animations` versus built-in Flutter APIs](#7-animations-versus-built-in-flutter-apis)
+- [6. When `animations` is the correct abstraction](#6-whenanimationsis-the-correct-abstraction)
+- [7. `animations` versus built-in Flutter APIs](#7animationsversus-built-in-flutter-apis)
 - [8. Material motion as semantic information](#8-material-motion-as-semantic-information)
   - [Container continuity](#container-continuity)
   - [Shared spatial relationship](#shared-spatial-relationship)

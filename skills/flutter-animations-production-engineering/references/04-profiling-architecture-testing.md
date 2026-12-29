@@ -9,7 +9,7 @@ Source lines 2407–3076 from the supplied research guide.
 - [59. Responsive layouts](#59-responsive-layouts)
 - [60. Performance profiling workflow](#60-performance-profiling-workflow)
 - [61. Diagnose before changing code](#61-diagnose-before-changing-code)
-- [62. `saveLayer`, compositing, and raster work](#62-savelayer-compositing-and-raster-work)
+- [62. `saveLayer`, compositing, and raster work](#62savelayer-compositing-and-raster-work)
 - [63. Memory during transitions](#63-memory-during-transitions)
 - [64. Continuous motion and battery](#64-continuous-motion-and-battery)
 - [65. Motion design system](#65-motion-design-system)

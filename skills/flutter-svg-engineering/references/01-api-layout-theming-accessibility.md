@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [flutter_svg Engineering Skill for Flutter](#fluttersvg-engineering-skill-for-flutter)
+- [flutter_svg Engineering Skill for Flutter](#flutter_svg-engineering-skill-for-flutter)
   - [Purpose](#purpose)
 - [When to Use This Skill](#when-to-use-this-skill)
 - [When NOT to Use SVG](#when-not-to-use-svg)
@@ -31,7 +31,7 @@
 - [String and Dynamic SVGs](#string-and-dynamic-svgs)
   - [Do not construct huge markup repeatedly in `build`](#do-not-construct-huge-markup-repeatedly-in-build)
   - [Prefer color mapping to regenerating markup](#prefer-color-mapping-to-regenerating-markup)
-- [SVG from Memory / Bytes](#svg-from-memory-bytes)
+- [SVG from Memory / Bytes](#svg-from-memory--bytes)
   - [Cache-key implication](#cache-key-implication)
 - [Native File SVGs](#native-file-svgs)
   - [Web](#web)
@@ -74,7 +74,7 @@
   - [Decorative artwork](#decorative-artwork)
   - [Functional SVG inside a button](#functional-svg-inside-a-button)
   - [Do not use filename as semantics](#do-not-use-filename-as-semantics)
-- [RTL / Directionality](#rtl-directionality)
+- [RTL / Directionality](#rtl--directionality)
   - [Good candidates](#good-candidates)
   - [Do not mirror indiscriminately](#do-not-mirror-indiscriminately)
 - [Placeholders](#placeholders)

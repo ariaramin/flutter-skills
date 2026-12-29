@@ -22,4 +22,4 @@
 
 Quick choices: local UI state → existing local owner; complex shared data policy → existing feature/repository boundary; I/O → async transport; proven blocking native CPU → algorithm/isolate; browser CPU → yielding work/worker when justified; raster cost → paint/layers, not state-package migration.
 
-Before stopping, verify the requested behavior, affected callers, lifecycle/error paths, relevant check and remaining evidence gaps. The full task gates are in SKILL.md; this table adds no universal suite/build requirement.
+Before stopping, verify the requested behavior, affected callers, lifecycle/error paths, relevant check and remaining evidence gaps. This table adds no universal suite/build requirement.

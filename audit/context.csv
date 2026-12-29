@@ -1,0 +1,30 @@
+task,global_before,global_after,activated_before,activated_after,optional_before,optional_after,total_before,total_after
+Change one button color,7076,510,2409,422,0,0,9485,932
+Fix a narrow Row overflow,7076,510,2409,422,0,0,9485,932
+Toggle password visibility,7076,510,2409,422,0,0,9485,932
+Load favorites with a simple Cubit,7076,510,2409,422,0,0,9485,932
+Show installed Lottie asset once above success text,7076,510,15378,801,0,0,22454,1311
+Add a Pinput OTP screen,7076,510,10301,785,0,0,17377,1295
+Take a photo with CamerAwesome,7076,510,13211,836,0,0,20287,1346
+Launch native document scanning for a PDF,7076,510,4756,542,0,0,11832,1052
+Format mixed Persian and Arabic digits,7076,510,8327,549,0,0,15403,1059
+Fix a retained route leak,7076,510,3887,404,0,0,10963,914
+Diagnose unexplained animation jank,7076,510,3282,449,0,0,10358,959
+Cache API reads with ETag and offline fallback,7076,510,5525,588,0,0,12601,1098
+Persist offline orders in Drift with an existing database migration,7076,510,1786,423,1616,1616,10478,2549
+Configure verified deep links for multiple hosts,7076,510,3492,436,2460,2461,13028,3407
+Store a refresh credential with flutter_secure_storage,7076,510,3789,471,0,0,10865,981
+Refactor a complex Flutter feature with stale search results,7076,510,2737,544,526,526,10339,1580
+Review Flutter feature architecture,7076,510,3686,446,0,0,10762,956
+Prepare signed Android Play release with a new flavor,7076,510,3902,481,1121,1121,12099,2112
+Rebuild measured Figma frame in Flutter,7076,510,9374,490,0,0,16450,1000
+Update Google Play short description,7076,510,731,450,882,882,8689,1842
+Repair Dio cache fallback for private endpoints,7076,510,7800,632,0,0,14876,1142
+Replace expensive blur after confirmed raster spikes,7076,510,1870,383,0,0,8946,893
+Adjust interrupted spring velocity on a draggable sheet,7076,510,8048,457,1473,1473,16597,2440
+Use SharedAxisTransition for sequential steps,7076,510,3110,346,0,0,10186,856
+Detect corners in an existing document photo,7076,510,14365,785,0,0,21441,1295
+Capture both sides of an ID with a custom frame,7076,510,7070,546,0,0,14146,1056
+Scope an expensive computed object cache,7076,510,2207,398,0,0,9283,908
+Implement go_router auth redirect and verified incoming link delivery,7076,510,7077,831,4650,4650,18803,5991
+Fix spelling in a non-product README,7076,510,0,0,0,0,7076,510

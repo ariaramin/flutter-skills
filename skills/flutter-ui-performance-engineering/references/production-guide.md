@@ -79,40 +79,6 @@ a promise of literal zero jank on every OS/device/workload
 
 ---
 
-# When to Use This Skill
-
-Trigger this skill for tasks involving:
-
-- UI jank
-- low or unstable FPS
-- dropped frames
-- bad frame pacing
-- laggy scrolling
-- slow lists/grids
-- route-transition hitching
-- animation hitching
-- expensive CustomPainter
-- high UI time
-- high raster time
-- high GPU load
-- full-screen blur
-- excessive clipping
-- large images
-- image-list jank
-- slow text-heavy layouts
-- input latency
-- keyboard-opening jank
-- resize lag
-- platform-view lag
-- 90/120/144 Hz readiness
-- low-end-device tuning
-- memory-related performance degradation
-- long-session slowdown
-- performance architecture reviews
-- invalid performance folklore
-
----
-
 # Rule Language
 
 - **MUST** — correctness/lifecycle or non-negotiable performance requirement.

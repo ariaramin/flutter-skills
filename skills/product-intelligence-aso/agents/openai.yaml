@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Intelligence & ASO"
+  short_description: "Analyze products and draft store-ready marketing"
+  default_prompt: "Use $product-intelligence-aso to analyze this product and prepare evidence-backed listings for the requested platforms and locales."

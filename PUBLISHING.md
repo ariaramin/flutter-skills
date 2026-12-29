@@ -18,13 +18,7 @@ Confirm that every skill folder contains only material intended for public distr
 - Customer, employer, or personal data.
 - Proprietary source code, screenshots, or internal documentation.
 
-Validate all packages locally:
-
-```sh
-for manifest in skills/*/SKILL.md; do
-  test -f "$manifest"
-done
-```
+Run the [local validation checks](README.md#validation) against the files intended for publication. Include new skills and rules in the review. Exclude ignored validation workspaces, virtual environments and local credentials.
 
 ### 3. Publish the repository
 
@@ -37,7 +31,7 @@ git push -u origin main
 If the remote has not been configured yet, add it before pushing:
 
 ```sh
-git remote add origin https://github.com/YOUR-ACCOUNT/flutter-ai-skills.git
+git remote add origin https://github.com/ariaramin/flutter-skills.git
 ```
 
 ### 4. Configure the GitHub repository ⚙️
@@ -49,7 +43,7 @@ git remote add origin https://github.com/YOUR-ACCOUNT/flutter-ai-skills.git
 
 ## Create the first release
 
-Use a version tag such as `v1.0.0` for the first public release. Create the release from GitHub and include short notes covering:
+Choose the first release tag when the release is approved. Create the release from GitHub and include short notes covering:
 
 - The initial set of available skills.
 - The intended AI tools or environments, if known.
@@ -59,12 +53,11 @@ The skill folders stay in the repository. A release can point readers at those f
 
 ## Release workflow
 
-For every update:
-
-1. Validate the skill folders locally and confirm the GitHub Action passes. ✅
-2. Update `README.md` when the catalog, folder names, or usage guidance changes.
-3. Review every changed skill folder for private or sensitive information.
-4. Tag the release and publish clear release notes.
+1. Review the candidate diff and run the [manifest checks](README.md#validation). Run the ASO tests for validator changes and check the affected [routing cases](audit/CASES.md) for instruction changes.
+2. Match each manifest name to its directory. Check the [README catalog](README.md#skill-catalog), `script.js` entries, `index.html` fallback counts and [install guide](INSTALL.md). Verify that a copied skill resolves its own links and scripts.
+3. Check user-visible changes against [Unreleased](CHANGELOG.md#unreleased). Include renamed invocations, migrations and compatibility limits. For optimization claims link the [report](OPTIMIZATION_REPORT.md) and identify the baseline.
+4. Check for private data, credentials and local-only paths. Verify changed version-sensitive guidance against the relevant package source or official documentation.
+5. After pushing, check **Validate skills** on the pushed commit. For an approved tagged release, move the applicable notes under the version and date, then publish those notes with the matching tag.
 
 Use semantic versioning for repository releases:
 
@@ -72,6 +65,6 @@ Use semantic versioning for repository releases:
 - **Minor** — new skills or substantial new guidance.
 - **Patch** — corrections, clarifications, and non-breaking maintenance.
 
-## Ready-to-publish summary
+## GitHub Pages
 
-The repository documentation, community files, social preview, and skill-validation workflow are ready. Set the GitHub metadata, enable the recommended settings, then publish the first tagged release. 🎉
+The [public catalog](https://ariaramin.github.io/flutter-skills/) deploys from the repository root on `main`. After a catalog update, check the Pages deployment and confirm that the published card links to its skill and generates an install command with the correct folder name.

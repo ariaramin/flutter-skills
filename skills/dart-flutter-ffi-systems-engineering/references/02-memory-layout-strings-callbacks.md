@@ -30,7 +30,7 @@
 - [38. Opaque Handles](#38-opaque-handles)
 - [39. Strings](#39-strings)
 - [40. Dart String to Native UTF-8](#40-dart-string-to-native-utf-8)
-- [41. UTF-16 and `wchar_t`](#41-utf-16-and-wchart)
+- [41. UTF-16 and `wchar_t`](#41-utf-16-andwchar_t)
 - [42. Native String to Dart](#42-native-string-to-dart)
     - [Native-owned UTF-8 result](#native-owned-utf-8-result)
     - [Borrowed result](#borrowed-result)

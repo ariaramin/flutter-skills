@@ -2,11 +2,11 @@
 
 ## Contents
 
-- [go_router Integration](#gorouter-integration)
-  - [First decision: do you need app_links at all?](#first-decision-do-you-need-applinks-at-all)
-- [go_router Forwarding Pattern](#gorouter-forwarding-pattern)
-- [go_router Authentication](#gorouter-authentication)
-- [go_router Checklist](#gorouter-checklist)
+- [go_router Integration](#go_router-integration)
+  - [First decision: do you need app_links at all?](#first-decision-do-you-need-app_links-at-all)
+- [go_router Forwarding Pattern](#go_router-forwarding-pattern)
+- [go_router Authentication](#go_router-authentication)
+- [go_router Checklist](#go_router-checklist)
 - [Navigator Integration](#navigator-integration)
 - [Navigation Readiness](#navigation-readiness)
 - [Authentication-Gated Links](#authentication-gated-links)

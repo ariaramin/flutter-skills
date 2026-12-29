@@ -36,7 +36,7 @@
   - [Avoid repeated capability checks](#avoid-repeated-capability-checks)
   - [Do not cache trivial URI creation prematurely](#do-not-cache-trivial-uri-creation-prematurely)
   - [Prevent duplicate platform calls](#prevent-duplicate-platform-calls)
-  - [Avoid unnecessary `canLaunchUrl → launchUrl`](#avoid-unnecessary-canlaunchurl-launchurl)
+  - [Avoid unnecessary `canLaunchUrl → launchUrl`](#avoid-unnecessary-canlaunchurl--launchurl)
 - [Observability](#observability)
 
 ---

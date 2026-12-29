@@ -24,7 +24,7 @@
 - [66. File Uploads](#66-file-uploads)
     - [Apple difference](#apple-difference)
 - [67. Downloads](#67-downloads)
-- [68. `window.open` and Popups](#68-windowopen-and-popups)
+- [68. `window.open` and Popups](#68windowopenand-popups)
 - [69. JavaScript Dialogs](#69-javascript-dialogs)
 - [70. Console Messages](#70-console-messages)
 - [71. Debugging](#71-debugging)

@@ -6,17 +6,17 @@ Use this reference for `@mustCallSuper`, `@mustBeOverridden`, `@nonVirtual`, tem
 
 - [Inheritance Contracts](#inheritance-contracts)
 - [`@mustCallSuper`](#mustcallsuper)
-- [Do Not Add `@mustCallSuper` Casually](#do-not-add-mustcallsuper-casually)
+- [Do Not Add `@mustCallSuper` Casually](#do-not-addmustcallsupercasually)
 - [Empty Super Implementations](#empty-super-implementations)
 - [`@mustBeOverridden`](#mustbeoverridden)
 - [`@nonVirtual`](#nonvirtual)
 - [Template-Method Pattern](#template-method-pattern)
 - [Modern Dart Class Modifiers vs Legacy Meta](#modern-dart-class-modifiers-vs-legacy-meta)
   - [Decision matrix](#decision-matrix)
-- [`@sealed` vs Dart `sealed`](#sealed-vs-dart-sealed)
+- [`@sealed` vs Dart `sealed`](#sealedvs-dartsealed)
 - [Legacy Sealing Migration](#legacy-sealing-migration)
 - [Class Modifier Compatibility Warning](#class-modifier-compatibility-warning)
-- [Language Features That Supersede Legacy `meta`](#language-features-that-supersede-legacy-meta)
+- [Language Features That Supersede Legacy `meta`](#language-features-that-supersede-legacymeta)
 
 ---
 

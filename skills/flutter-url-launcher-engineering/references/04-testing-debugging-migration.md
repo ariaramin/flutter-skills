@@ -22,7 +22,7 @@
   - [Web opens nothing](#web-opens-nothing)
   - [In-app mode fails](#in-app-mode-fails)
   - [Wrong application opens](#wrong-application-opens)
-- [OAuth / Authentication Flows](#oauth-authentication-flows)
+- [OAuth / Authentication Flows](#oauth--authentication-flows)
 - [Payments](#payments)
 - [Migration Workflow](#migration-workflow)
 

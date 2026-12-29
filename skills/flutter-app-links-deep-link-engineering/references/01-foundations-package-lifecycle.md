@@ -2,14 +2,14 @@
 
 ## Contents
 
-- [app_links Deep-Link Engineering Skill for Flutter](#applinks-deep-link-engineering-skill-for-flutter)
+- [app_links Deep-Link Engineering Skill for Flutter](#app_links-deep-link-engineering-skill-for-flutter)
   - [Purpose](#purpose)
   - [When to Use This Skill](#when-to-use-this-skill)
-  - [When NOT to Use app_links](#when-not-to-use-applinks)
+  - [When NOT to Use app_links](#when-not-to-use-app_links)
 - [Core Principles](#core-principles)
 - [Mental Model](#mental-model)
 - [Package Responsibilities](#package-responsibilities)
-  - [app_links responsibilities](#applinks-responsibilities)
+  - [app_links responsibilities](#app_links-responsibilities)
   - [Platform responsibilities](#platform-responsibilities)
   - [Hosting responsibilities](#hosting-responsibilities)
   - [Router responsibilities](#router-responsibilities)

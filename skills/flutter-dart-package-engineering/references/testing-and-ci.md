@@ -1,6 +1,6 @@
 # Testing and CI
 
-Test strategy for packages and plugins, verification commands, and CI/publishing workflows. Strength labels per SKILL.md §1.
+Test strategy for packages and plugins, verification commands, and CI/publishing workflows.
 
 ## Test taxonomy and where each applies
 

@@ -1,6 +1,6 @@
 # Publishing and maintenance
 
-Versioning, release mechanics, scoring, deprecation, security, and long-term maintenance. Strength labels per SKILL.md §1. **All publish/retract/discontinue actions require an explicit user instruction** — automation and dry-runs are the agent's ceiling otherwise.
+Versioning, release mechanics, scoring, deprecation, security, and long-term maintenance. **All publish/retract/discontinue actions require an explicit user instruction** — automation and dry-runs are the agent's ceiling otherwise.
 
 ## Versioning rules
 

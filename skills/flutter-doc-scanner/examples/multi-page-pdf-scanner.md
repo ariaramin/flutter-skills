@@ -21,7 +21,7 @@ class PdfDocumentScannerScreen extends StatefulWidget {
 }
 
 class _PdfDocumentScannerScreenState extends State<PdfDocumentScannerScreen> {
-  final FlutterDocScanner _scanner = const FlutterDocScanner();
+  final FlutterDocScanner _scanner = FlutterDocScanner();
   bool _isScanning = false;
   File? _scannedPdfFile;
   int _pageCount = 0;

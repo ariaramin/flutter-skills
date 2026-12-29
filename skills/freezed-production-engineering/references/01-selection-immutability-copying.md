@@ -4,7 +4,7 @@ Original source lines: 1–1169
 
 ## Table of contents
 
-  - [name: freezed-production-engineering description: Production-grade guidance for deciding when and how to use Freezed in modern Flutter and Dart repositories, including immutable modeling, sealed unions, JSON serialization, performance, build\_runner, migrations, diagnostics, and architecture tradeoffs.](#name-freezed-production-engineering-description-production-grade-guidance-for-deciding-when-and-how-)
+  - [name: freezed-production-engineering description: Production-grade guidance for deciding when and how to use Freezed in modern Flutter and Dart repositories, including immutable modeling, sealed unions, JSON serialization, performance, build\_runner, migrations, diagnostics, and architecture tradeoffs.](#name-freezed-production-engineering-description-production-grade-guidance-for-deciding-when-and-how-to-use-freezed-in-modern-flutter-and-dart-repositories-including-immutable-modeling-sealed-unions-json-serialization-performance-build_runner-migrations-diagnostics-and-architecture-tradeoffs)
 - [Freezed Production Engineering Skill](#freezed-production-engineering-skill)
   - [1. Purpose](#1-purpose)
 - [2. Core engineering philosophy](#2-core-engineering-philosophy)
@@ -27,20 +27,20 @@ Original source lines: 1–1169
 - [17. Equality and hashCode](#17-equality-and-hashcode)
   - [Runtime implication](#runtime-implication)
 - [18. Equality in state-management systems](#18-equality-in-state-management-systems)
-- [19. `copyWith`](#19-copywith)
-- [20. Nested `copyWith`](#20-nested-copywith)
-- [21. Collection updates and `copyWith`](#21-collection-updates-and-copywith)
-- [22. Disabling `copyWith`](#22-disabling-copywith)
+- [19. `copyWith`](#19copywith)
+- [20. Nested `copyWith`](#20-nestedcopywith)
+- [21. Collection updates and `copyWith`](#21-collection-updates-andcopywith)
+- [22. Disabling `copyWith`](#22-disablingcopywith)
 - [23. Constructors and custom behavior](#23-constructors-and-custom-behavior)
 - [24. Business logic placement](#24-business-logic-placement)
-- [25. Validation and `@Assert`](#25-validation-and-assert)
+- [25. Validation and `@Assert`](#25-validation-andassert)
 - [26. Default values](#26-default-values)
 - [27. Non-constant defaults](#27-non-constant-defaults)
 - [28. Classic Freezed classes](#28-classic-freezed-classes)
 - [29. Freezed unions](#29-freezed-unions)
 - [30. Do not use a union for every state](#30-do-not-use-a-union-for-every-state)
 - [31. Modern Dart pattern matching](#31-modern-dart-pattern-matching)
-- [32. `when`, `map`, `maybeWhen`, and historical code](#32-when-map-maybewhen-and-historical-code)
+- [32. `when`, `map`, `maybeWhen`, and historical code](#32whenmapmaybewhen-and-historical-code)
 - [33. Shared union fields](#33-shared-union-fields)
 
 ---

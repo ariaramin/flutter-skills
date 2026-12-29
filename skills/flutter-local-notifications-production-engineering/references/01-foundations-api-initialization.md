@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-- [skill.md — Production-grade `flutter_local_notifications`engineering](#skillmd-production-grade-flutterlocalnotificationsengineering)
+- [skill.md — Production-grade `flutter_local_notifications`engineering](#skillmd--production-gradeflutter_local_notificationsengineering)
   - [Purpose](#purpose)
 - [1. Research baseline and version contract](#1-research-baseline-and-version-contract)
 - [2. AI coding-agent operating rules](#2-ai-coding-agent-operating-rules)

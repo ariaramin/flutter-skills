@@ -22,7 +22,7 @@
 - [87. External Schemes](#87-external-schemes)
 - [88. Content Security Policy](#88-content-security-policy)
 - [89. Privacy](#89-privacy)
-- [90. Ephemeral / Incognito Sessions](#90-ephemeral-incognito-sessions)
+- [90. Ephemeral / Incognito Sessions](#90-ephemeral--incognito-sessions)
 - [91. Data Clearing](#91-data-clearing)
 - [92. Accessibility](#92-accessibility)
 - [93. Keyboard and Forms](#93-keyboard-and-forms)

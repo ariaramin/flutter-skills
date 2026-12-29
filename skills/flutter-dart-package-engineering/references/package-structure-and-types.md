@@ -1,10 +1,10 @@
 # Package structure and types
 
-Evidence-based rules for choosing a package type, structuring it, and writing a valid pubspec. Strength labels per SKILL.md §1. Sources at the end of each section.
+Evidence-based rules for choosing a package type, structuring it, and writing a valid pubspec. Sources at the end of each section.
 
 ## Package type decision detail
 
-Extends the SKILL.md §3 table with the decision rationale:
+Choose a package type by capability.
 
 - **Pure Dart package** — the default. Reachable from every platform including web and Dart standalone; no native build complexity; widest audience, simplest CI. RECOMMENDED as first choice.
 - **Flutter (Dart) package** — depends on the Flutter framework (widgets, schedulers) but contains no native code. Runs everywhere Flutter runs; still one codebase. Requires `flutter` in `environment` (only the lower bound is enforced).

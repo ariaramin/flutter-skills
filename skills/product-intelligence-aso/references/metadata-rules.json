@@ -1,0 +1,32 @@
+{
+  "reviewed_on": "2026-12-05",
+  "platforms": {
+    "google-play": {
+      "main_required": ["app_name", "short_description", "full_description"],
+      "surfaces": {
+        "custom": ["app_name", "short_description", "full_description"],
+        "experiment": ["short_description", "full_description"]
+      },
+      "fields": {
+        "app_name": {"unit": "code_points", "max": 30, "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+        "short_description": {"unit": "code_points", "max": 80, "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+        "full_description": {"unit": "code_points", "max": 4000, "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+        "release_notes": {"unit": "code_points", "max": 500, "source": "https://support.google.com/googleplay/android-developer/answer/9859348"}
+      }
+    },
+    "apple-app-store": {
+      "main_required": ["app_name", "description", "keywords", "support_url"],
+      "surfaces": {"custom": ["promotional_text"]},
+      "fields": {
+        "app_name": {"unit": "code_points", "min": 2, "max": 30, "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information/"},
+        "subtitle": {"unit": "code_points", "max": 30, "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information/"},
+        "promotional_text": {"unit": "code_points", "max": 170, "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"},
+        "description": {"unit": "code_points", "max": 4000, "format": "plain_text", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"},
+        "keywords": {"unit": "utf8_bytes", "max": 100, "format": "apple_keywords", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"},
+        "whats_new": {"unit": "code_points", "max": 4000, "stage": "update", "required": true, "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"},
+        "support_url": {"format": "web_url", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"},
+        "marketing_url": {"format": "web_url", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/"}
+      }
+    }
+  }
+}

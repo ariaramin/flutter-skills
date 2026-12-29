@@ -1,13 +1,13 @@
 [
   {
     "path": "README.md",
-    "sha256": "31d887af75be2bb3f4e7ac548264d16c6a6bb60e780556e018ce7ab7b524bc9c",
-    "bytes": 1111
+    "sha256": "c269b04f3ec8003ef8d99c01119ad8ed96db2557de07faee22dd5173049e232a",
+    "bytes": 1100
   },
   {
     "path": "SKILL.md",
-    "sha256": "3a89303d311695d7fe3e37e9c3d8f963165de736069fe25793e8513094797002",
-    "bytes": 18485
+    "sha256": "f42308da3dd174dd3ad860da488e80d4537cb388d8ab72c6ab1f6a0a0774e860",
+    "bytes": 2220
   },
   {
     "path": "examples/feature-release-plan.md",

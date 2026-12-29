@@ -11,7 +11,7 @@ Heavy descendants, responsive UX, tests, debugging, and version migration.
 - [Tables](#tables)
 - [Error States](#error-states)
   - [Cached data plus refresh failure](#cached-data-plus-refresh-failure)
-- [Timeout / Slow Network UX](#timeout-slow-network-ux)
+- [Timeout / Slow Network UX](#timeout--slow-network-ux)
 - [Navigation](#navigation)
 - [Tabs](#tabs)
 - [Responsive Layouts](#responsive-layouts)

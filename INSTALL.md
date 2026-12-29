@@ -1,13 +1,13 @@
 # Install Flutter Skills
 
-Copy a skill folder into the directory your coding agent already scans. Each skill is the directory that contains `SKILL.md`, including its `references/` and `examples/` files. Do not add these folders to `pubspec.yaml`.
+Copy the entire skill folder into the directory your coding agent already scans. A skill contains `SKILL.md` and may include references, examples, schemas, or scripts. Keep the files together so the agent can follow the links and run any bundled tools.
 
 Pick one scope:
 
-- **This Flutter app.** Put the skill in the app repository. Teammates get it when they clone the app.
+- **One project.** Put the skill in the project repository. Teammates get it when they clone the project.
 - **Every project on this machine.** Put the skill in your home directory. It stays on your computer.
 
-Install the skills you expect to use. Installing all 72 makes the agent's skill list long.
+Install the skills you expect to use to keep the agent's skill list focused.
 
 Replace `flutter-go-router-engineering` in the commands below with any folder name from the [catalog](README.md#skill-catalog).
 
@@ -19,6 +19,12 @@ From the Flutter app:
 
 ```sh
 npx skills add ariaramin/flutter-skills --skill flutter-go-router-engineering
+```
+
+For product positioning, web SEO, or store listings, install the [product intelligence and ASO skill](skills/product-intelligence-aso/SKILL.md). Its optional metadata validator uses Python 3.
+
+```sh
+npx skills add ariaramin/flutter-skills --skill product-intelligence-aso
 ```
 
 The command asks which agents to target. To skip the questions, name them:
@@ -102,7 +108,7 @@ Cursor also loads `.claude/skills/`, `.codex/skills/`, `~/.claude/skills/`, and 
 
 When Gemini CLI finds the same skill name in both `.agents/skills/` and `.gemini/skills/`, the `.agents` copy wins. The same rule applies under your home directory.
 
-Cursor and OpenCode require the `name` in `SKILL.md` to match the skill folder. In this repository that is already true except for `skills/flutter-caching-engineering`, whose manifest name is `flutter-caching`. Copy that folder as it is, and expect those two agents to ignore it until the name and folder match.
+Keep the manifest name and folder identical for Cursor and OpenCode. For older cache installations see [updating a skill](#update-an-installed-skill).
 
 Windsurf, Cline, Continue, Amp, Roo Code, and the other flags above do not all share one official directory. Install them with `npx skills add -a <agent>` or `gh skill install --agent <agent>` so the tool writes to the path it supports. The [skills CLI agent table](https://github.com/vercel-labs/skills#supported-agents) lists the directories that CLI uses.
 
@@ -202,6 +208,33 @@ cp -R ./flutter-skills-install/skills/flutter-go-router-engineering ./selected-s
 
 The landing page builds the same four download commands for the skills it lists.
 
+## Update an installed skill
+
+1. Locate the installed folder and check whether it is a copy or a symlink. If you edited the installed files, save those changes before updating.
+2. For a managed installation, use the same installer, agent and scope. For a manual copy, download the updated folder separately and compare it with your installed copy. Replace the whole folder after preserving local customizations so that old references do not survive the update.
+3. Reload the agent and check the skill name. Remove duplicate registrations only after confirming which copy the agent uses.
+
+The cache guide now declares `flutter-caching-engineering`, matching its existing folder. Update prompts and shortcuts that explicitly call `flutter-caching`. All other skill names and installation paths are unchanged.
+
+The optimizer, audit data and changelog stay outside installed skill folders. Ordinary use needs no tokenizer or measurement tools.
+
+## Optional rules
+
+The [rules folder](rules/) contains standalone Markdown instructions. Installing a skill does not enable these files. Use your agent's project instructions or scoped rule mechanism to include the relevant file or paste its contents. Preserve existing project instructions and the host's required metadata.
+
+| Scope | Files | When to use |
+| --- | --- | --- |
+| Global | `rules.md` | One lightweight project default if the app needs one |
+| Flutter and Dart | `flutter_dart.md`, `flutter-style.md` | Language conventions or Flutter integration for matching files |
+| State | `bloc.md` | Features using Bloc or Cubit |
+| Diagnosis | `flutter_errors.md` | A framework assertion or layout failure |
+| Architecture | `clean-architecture.md`, `patterns-of-enterprise-application-architecture.md` | Dependency boundaries or complex business and persistence decisions |
+| Review | `code_review.md` | A diff or pull request review |
+| Refactoring | `refactoring.md`, `refactoring-guru.md`, `working-effectively-with-legacy-code.md` | Mobile refactor, specific smell or difficult legacy seam |
+| Specialized | `clean_code.md`, `code-complete.md`, `a-philosophy-of-software-design.md`, `the-pragmatic-programmer.md`, `release-it.md` | Readability, construction, interface complexity, reversibility or operational resilience respectively |
+
+Choose only the rule that addresses the current question. Loading every rule globally repeats decisions and increases the cost of unrelated tasks.
+
 ## Check the install
 
 Confirm the manifest is in place:
@@ -223,7 +256,7 @@ Claude Code and Copilot CLI can also list skills with `/skills`. Copilot CLI inv
 - The copied object must be the skill directory. `SKILL.md` alone is not enough, because the manifest links to files beside it.
 - The folder must sit directly inside the agent's skills directory: `~/.cursor/skills/flutter-go-router-engineering/SKILL.md`, not `~/.cursor/skills/SKILL.md`.
 - A directory directly under this repository's `skills/` is not an installed skill. Agents do not scan that checkout unless you point them at it or copy the folder.
-- Cursor and OpenCode skip a skill whose `name` does not match its folder. See `flutter-caching-engineering` above.
+- Keep each manifest name identical to its folder name, including `flutter-caching-engineering`.
 - On Windows, a failed symlink looks like a missing skill. Install again with `npx skills add --copy`.
 - Personal Cursor skills stay on your machine. Cloud Agents do not receive `~/.agents/skills/` or an unsynced `~/.cursor/skills/`. For a cloud session, put the skill in the project or sync `~/.cursor/skills/` from Cursor's Agents settings.
 - Product paths change. If a command here disagrees with the agent, follow the vendor page in the table.

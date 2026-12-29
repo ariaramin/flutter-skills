@@ -3,7 +3,7 @@
 This file preserves the uploaded **Research Findings** and adds navigation only.
 
 ## Table of contents
-- [Flutter Concurrency, Memory & Performance — Research Findings](#flutter-concurrency-memory-performance-research-findings)
+- [Flutter Concurrency, Memory & Performance — Research Findings](#flutter-concurrency-memory--performance--research-findings)
   - [Research Baseline](#research-baseline)
 - [Major Findings](#major-findings)
   - [1. async is not parallelism](#1-async-is-not-parallelism)
@@ -43,7 +43,7 @@ This file preserves the uploaded **Research Findings** and adds navigation only.
   - [NativeCallable](#nativecallable)
 - [HTTP Findings](#http-findings)
 - [JSON Findings](#json-findings)
-- [UI / Rendering Findings](#ui-rendering-findings)
+- [UI / Rendering Findings](#ui--rendering-findings)
   - [Rebuilds](#rebuilds)
   - [const](#const)
   - [Lazy lists](#lazy-lists)
@@ -61,7 +61,7 @@ This file preserves the uploaded **Research Findings** and adds navigation only.
   - [Web](#web)
 - [Platform Channel Finding](#platform-channel-finding)
 - [Current Thread-Model Change](#current-thread-model-change)
-- [Deprecated / Changed Advice](#deprecated-changed-advice)
+- [Deprecated / Changed Advice](#deprecated--changed-advice)
   - [cacheExtent](#cacheextent)
   - [Fixed 16 ms frame rule](#fixed-16-ms-frame-rule)
   - [Separate UI/platform native threads](#separate-uiplatform-native-threads)
@@ -74,13 +74,13 @@ This file preserves the uploaded **Research Findings** and adds navigation only.
   - [Isolates for normal async HTTP](#isolates-for-normal-async-http)
   - [Force GC to fix leaks](#force-gc-to-fix-leaks)
   - [Background isolate means mobile background service](#background-isolate-means-mobile-background-service)
-  - [plugin_ffi as default new C interop workflow](#pluginffi-as-default-new-c-interop-workflow)
+  - [plugin_ffi as default new C interop workflow](#plugin_ffi-as-default-new-c-interop-workflow)
 - [Conflicting or Nuanced Guidance](#conflicting-or-nuanced-guidance)
   - ["Each isolate has its own memory" vs VM isolate-group heap](#each-isolate-has-its-own-memory-vs-vm-isolate-group-heap)
   - [Flutter docs' "UI thread" terminology vs merged native threads](#flutter-docs-ui-thread-terminology-vs-merged-native-threads)
   - [Flutter cookbook 16 ms parsing threshold vs high-refresh devices](#flutter-cookbook-16-ms-parsing-threshold-vs-high-refresh-devices)
   - [Official isolate guidance mentioning I/O](#official-isolate-guidance-mentioning-io)
-- [Undocumented / Uncertain Areas](#undocumented-uncertain-areas)
+- [Undocumented / Uncertain Areas](#undocumented--uncertain-areas)
 - [Evidence Map](#evidence-map)
 - [Recommended Architecture Conclusions](#recommended-architecture-conclusions)
 

@@ -22,9 +22,9 @@ Use this reference when deciding whether metadata fits application code versus r
 - [Important Meta-Related Analyzer Diagnostics](#important-meta-related-analyzer-diagnostics)
 - [Linter Integration](#linter-integration)
 - [Async Lint Policy](#async-lint-policy)
-- [`optionalTypeArgs` and Lints](#optionaltypeargs-and-lints)
+- [`optionalTypeArgs` and Lints](#optionaltypeargsand-lints)
 - [Dependency Management](#dependency-management)
-- [When `meta` Can Be a Dev Dependency](#when-meta-can-be-a-dev-dependency)
+- [When `meta` Can Be a Dev Dependency](#whenmetacan-be-a-dev-dependency)
 
 ---
 

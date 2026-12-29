@@ -12,7 +12,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_doc_scanner/flutter_doc_scanner.dart';
 
 class QuickScanService {
-  final FlutterDocScanner _scanner = const FlutterDocScanner();
+  final FlutterDocScanner _scanner = FlutterDocScanner();
 
   /// Captures a single document image without post-capture review screens.
   /// On Android, uses Base Scanner Mode.

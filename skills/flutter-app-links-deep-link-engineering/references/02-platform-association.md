@@ -16,7 +16,7 @@
 - [iOS Link Opening Behavior](#ios-link-opening-behavior)
 - [iOS 7.x Lifecycle Behavior](#ios-7x-lifecycle-behavior)
 - [iOS Testing](#ios-testing)
-- [macOS / Other Platforms](#macos-other-platforms)
+- [macOS / Other Platforms](#macos--other-platforms)
   - [macOS](#macos)
   - [Windows](#windows)
   - [Linux](#linux)

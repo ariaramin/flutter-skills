@@ -12,7 +12,7 @@
   - [Deferred loading](#deferred-loading)
   - [Web platform views](#web-platform-views)
 - [Desktop](#desktop)
-- [Battery / Thermal Efficiency](#battery-thermal-efficiency)
+- [Battery / Thermal Efficiency](#battery--thermal-efficiency)
 - [Timers and Polling](#timers-and-polling)
 - [App Lifecycle](#app-lifecycle)
 - [Streams](#streams)

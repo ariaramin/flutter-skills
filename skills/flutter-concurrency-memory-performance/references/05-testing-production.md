@@ -24,7 +24,7 @@ Source-preserving excerpt from the uploaded production skill. Use this file when
   - [Eager large collection](#eager-large-collection)
   - [Excessive shrinkWrap](#excessive-shrinkwrap)
   - [Blanket RepaintBoundary](#blanket-repaintboundary)
-  - [Excessive effects / saveLayer](#excessive-effects-savelayer)
+  - [Excessive effects / saveLayer](#excessive-effects--savelayer)
   - [Debug-mode benchmarking](#debug-mode-benchmarking)
   - [Mechanical const optimization](#mechanical-const-optimization)
   - [Forced GC as application fix](#forced-gc-as-application-fix)

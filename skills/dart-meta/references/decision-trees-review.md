@@ -4,14 +4,14 @@ Use this reference during design/review/refactoring when choosing an annotation,
 
 ## Table of contents
 
-- [Decision Tree — Should I Add `@immutable`?](#decision-tree-should-i-add-immutable)
-- [Decision Tree — `_private`, `@protected`, or `@internal`?](#decision-tree-private-protected-or-internal)
-- [Decision Tree — Should I Use `@visibleForTesting`?](#decision-tree-should-i-use-visiblefortesting)
-- [Decision Tree — Should I Use `@mustCallSuper`?](#decision-tree-should-i-use-mustcallsuper)
-- [Decision Tree — `@sealed` or Native Modifiers?](#decision-tree-sealed-or-native-modifiers)
-- [Decision Tree — Should This API Be `@experimental`?](#decision-tree-should-this-api-be-experimental)
-- [Decision Tree — Should This Return Value Use `@useResult`?](#decision-tree-should-this-return-value-use-useresult)
-- [Decision Tree — Deprecate or Remove?](#decision-tree-deprecate-or-remove)
+- [Decision Tree — Should I Add `@immutable`?](#decision-tree--should-i-addimmutable)
+- [Decision Tree — `_private`, `@protected`, or `@internal`?](#decision-tree-_privateprotected-orinternal)
+- [Decision Tree — Should I Use `@visibleForTesting`?](#decision-tree--should-i-usevisiblefortesting)
+- [Decision Tree — Should I Use `@mustCallSuper`?](#decision-tree--should-i-usemustcallsuper)
+- [Decision Tree — `@sealed` or Native Modifiers?](#decision-tree-sealedor-native-modifiers)
+- [Decision Tree — Should This API Be `@experimental`?](#decision-tree--should-this-api-beexperimental)
+- [Decision Tree — Should This Return Value Use `@useResult`?](#decision-tree--should-this-return-value-useuseresult)
+- [Decision Tree — Deprecate or Remove?](#decision-tree--deprecate-or-remove)
 - [Anti-Patterns](#anti-patterns)
 - [Code Review Strategy](#code-review-strategy)
   - [Necessity](#necessity)

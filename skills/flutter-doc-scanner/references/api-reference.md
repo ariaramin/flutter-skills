@@ -15,7 +15,7 @@ Instantiation:
 ```dart
 final scanner = FlutterDocScanner();
 ```
-*(Class has an un-named default const constructor `const FlutterDocScanner()`).*
+*(Class has an implicit default constructor `FlutterDocScanner()`).*
 
 ### Method Signatures
 

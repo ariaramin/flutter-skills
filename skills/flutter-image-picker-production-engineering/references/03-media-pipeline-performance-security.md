@@ -3,13 +3,13 @@
 ## Table of contents
 
 - [36. Image resizing](#36-image-resizing)
-- [37. `imageQuality`](#37-imagequality)
+- [37. `imageQuality`](#37imagequality)
 - [38. Choosing optimization strategy](#38-choosing-optimization-strategy)
 - [39. Image formats](#39-image-formats)
 - [40. Orientation and EXIF](#40-orientation-and-exif)
 - [41. Large image memory model](#41-large-image-memory-model)
 - [42. Preview performance](#42-preview-performance)
-- [43. `File` vs bytes vs streams](#43-file-vs-bytes-vs-streams)
+- [43. `File` vs bytes vs streams](#43filevs-bytes-vs-streams)
 - [44. Avoid byte round trips](#44-avoid-byte-round-trips)
 - [45. Efficient stream upload boundary](#45-efficient-stream-upload-boundary)
 - [46. Large videos](#46-large-videos)

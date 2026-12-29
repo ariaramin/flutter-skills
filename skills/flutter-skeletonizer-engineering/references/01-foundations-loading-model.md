@@ -22,7 +22,7 @@ Foundations, loading-state selection, package mechanics, fake-data boundaries, a
   - [New repository baseline](#new-repository-baseline)
 - [Core Skeletonizer API](#core-skeletonizer-api)
   - [Reading current state inside a descendant](#reading-current-state-inside-a-descendant)
-- [Enabled / Disabled Behavior](#enabled-disabled-behavior)
+- [Enabled / Disabled Behavior](#enabled--disabled-behavior)
   - [Do not overstate child-state preservation](#do-not-overstate-child-state-preservation)
   - [Animated effect rebuild behavior](#animated-effect-rebuild-behavior)
 - [Fake Data Strategy](#fake-data-strategy)

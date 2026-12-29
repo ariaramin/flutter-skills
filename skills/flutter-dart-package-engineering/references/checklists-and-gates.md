@@ -1,12 +1,12 @@
 # Checklists and gates
 
-Quality gates for package work. For each gate: what to inspect, what fails, the verifying tool/command, whether it is **mandatory** (must hold before the task is done) or **conditional** (applies only to the listed package types/situations), and the corrective action. Mark N/A gates explicitly rather than skipping silently.
+Use the gates relevant to the requested package type and release stage. Distinguish enforced checks from project preferences. Report blockers and unverified requirements.
 
 ## G1. Package design gate (new package / architecture change)
 
 - Inspect: chosen type vs requirement (no native code → Dart package; bundling C → FFI package; platform channels → plugin; multi-vendor/per-platform cadence → federated).
 - Fail: federated structure for a single-implementation API; plugin wrapper around a pure Dart capability; FFI package needing the Flutter Plugin API.
-- Verify: decision traced against the type table (SKILL.md §3). Mandatory before scaffolding.
+- Verify: decision traced against the type table in `package-structure-and-types.md`. Mandatory before scaffolding.
 
 ## G2. Pubspec and layout gate (every release, new package)
 

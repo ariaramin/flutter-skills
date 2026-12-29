@@ -21,13 +21,19 @@ skill-name/
 
 `SKILL.md` is the skill manifest. Include only the files the skill needs, and keep references narrowly focused.
 
-Before opening a pull request, confirm every skill folder has a manifest:
+### Keep a skill independently usable
 
-```sh
-for manifest in skills/*/SKILL.md; do
-  test -f "$manifest"
-done
-```
+- Match the manifest name to the folder. Describe the decision the skill owns and distinguish the closest alternative.
+- Keep common tasks in the manifest. Link to an optional file only where the reader can tell when to open it. Keep examples and tools inside the installed folder.
+- Preserve meaningful constraints such as resource ownership, permissions, migration safety and failure recovery. Remove repeated setup and unrelated workflows before cutting technical details.
+- For overlapping skills, check a positive and a negative prompt from the [routing cases](audit/CASES.md). Add a case when a new decision is missing.
+- For a task-specific rule, describe its scope in the [installation guide](INSTALL.md#optional-rules). Keep global guidance small.
+
+### Before opening a pull request
+
+Run the [local checks](README.md#validation) relevant to the change. Check links from the copied folder and update any bundled integrity manifest for changed files. If the catalog changes, sync the README, website and installation instructions. Record user-visible changes and migration steps under [Unreleased](CHANGELOG.md#unreleased).
+
+Use the [measurement tool](OPTIMIZATION_REPORT.md#reproduce) for claims about context cost. Preserve the baseline and distinguish file counts, modeled loads and executed agent trials.
 
 ## Pull requests
 

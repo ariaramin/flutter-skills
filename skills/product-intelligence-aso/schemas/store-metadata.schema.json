@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Storefront metadata check input",
+  "description": "Supply final strings only. The validator applies platform, surface, release-stage, and counted length rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["listings"],
+  "properties": {
+    "listings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["platform", "locale", "surface", "release_stage", "fields"],
+        "properties": {
+          "platform": {"enum": ["google-play", "apple-app-store"]},
+          "locale": {"type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$"},
+          "market": {"type": "string", "minLength": 1},
+          "surface": {"enum": ["main", "custom", "experiment"]},
+          "variant": {"type": "string", "minLength": 1},
+          "release_stage": {"enum": ["initial", "update"]},
+          "fields": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {"pattern": "^[a-z][a-z0-9_]*$"},
+            "additionalProperties": {"type": "string", "minLength": 1}
+          }
+        },
+        "allOf": [
+          {
+            "if": {"properties": {"surface": {"enum": ["custom", "experiment"]}}},
+            "then": {"required": ["variant"]},
+            "else": {"not": {"required": ["variant"]}}
+          }
+        ]
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@
 - [73. Batch APIs](#73-batch-apis)
 - [74. Allocation Performance](#74-allocation-performance)
 - [75. Native Handle Reuse](#75-native-handle-reuse)
-- [76. `isLeaf`](#76-isleaf)
+- [76. `isLeaf`](#76isleaf)
 - [77. Native Library Initialization](#77-native-library-initialization)
 - [78. Release-Mode Benchmarking](#78-release-mode-benchmarking)
 - [79. Memory Profiling](#79-memory-profiling)
@@ -38,7 +38,7 @@
 - [84. Security](#84-security)
 - [85. Native Dependency Supply Chain](#85-native-dependency-supply-chain)
 - [86. Secrets](#86-secrets)
-- [87. DLL / Library Search Security](#87-dll-library-search-security)
+- [87. DLL / Library Search Security](#87-dll--library-search-security)
 
 ---
 # 63. Android Integration

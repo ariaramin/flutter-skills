@@ -3,7 +3,7 @@
 ## Table of contents
 
 - [21. HTTPS-First Policy](#21-https-first-policy)
-- [22. TLS / SSL Errors](#22-tls-ssl-errors)
+- [22. TLS / SSL Errors](#22-tls--ssl-errors)
 - [23. Certificate Pinning](#23-certificate-pinning)
 - [24. Mixed Content](#24-mixed-content)
 - [25. JavaScript Configuration](#25-javascript-configuration)
@@ -14,7 +14,7 @@
 - [30. Typed Bridge Protocol](#30-typed-bridge-protocol)
 - [31. Bridge Origin Limitation](#31-bridge-origin-limitation)
 - [32. Bridge Performance](#32-bridge-performance)
-- [33. `loadHtmlString`](#33-loadhtmlstring)
+- [33. `loadHtmlString`](#33loadhtmlstring)
 - [34. Local HTML Security](#34-local-html-security)
 - [35. Flutter Assets and Local Files](#35-flutter-assets-and-local-files)
 - [36. Cookies](#36-cookies)

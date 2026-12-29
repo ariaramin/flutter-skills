@@ -23,7 +23,7 @@ Source excerpt: lines 1-897 of the supplied Dio engineering guide.
   - [UI](#ui)
   - [State management](#state-management)
   - [Repository](#repository)
-  - [Typed API client / remote data source](#typed-api-client-remote-data-source)
+  - [Typed API client / remote data source](#typed-api-client--remote-data-source)
   - [Dio](#dio)
 - [Dio Client Configuration](#dio-client-configuration)
   - [Good global configuration](#good-global-configuration)

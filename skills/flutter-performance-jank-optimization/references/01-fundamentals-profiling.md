@@ -1,6 +1,6 @@
 # Contents
 
-- [Flutter Performance & Jank Optimization Skill](#flutter-performance-jank-optimization-skill)
+- [Flutter Performance & Jank Optimization Skill](#flutter-performance--jank-optimization-skill)
   - [Purpose](#purpose)
     - [Version baseline](#version-baseline)
   - [When to Use This Skill](#when-to-use-this-skill)

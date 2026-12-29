@@ -2,11 +2,10 @@
 
 ## Contents
 
-  - [name: path-provider-production-storage description: Production-grade Flutter filesystem location selection, lifecycle design, I/O, security, performance, migration, and testing using path\_provider.](#name-path-provider-production-storage-description-production-grade-flutter-filesystem-location-selection-lifecycle-desig)
-- [`path_provider` Production Storage Engineering Skill](#pathprovider-production-storage-engineering-skill)
+- [`path_provider` Production Storage Engineering Skill](#path_providerproduction-storage-engineering-skill)
   - [1. Purpose](#1-purpose)
 - [2. Evidence Discipline](#2-evidence-discipline)
-- [3. What `path_provider` Does](#3-what-pathprovider-does)
+- [3. What `path_provider` Does](#3-whatpath_providerdoes)
   - [3.1 What it does not do](#31-what-it-does-not-do)
 - [4. Repository Reconnaissance](#4-repository-reconnaissance)
 - [5. Version Compatibility and Migration Awareness](#5-version-compatibility-and-migration-awareness)
@@ -51,7 +50,6 @@
 <!-- BEGIN SOURCE -->
 ---
 
-## name: path-provider-production-storage description: Production-grade Flutter filesystem location selection, lifecycle design, I/O, security, performance, migration, and testing using path\_provider.
 
 # `path_provider` Production Storage Engineering Skill
 

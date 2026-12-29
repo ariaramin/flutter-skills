@@ -2,23 +2,23 @@
 
 ## Table of contents
 
-- [research_sources.md](#researchsourcesmd)
-- [Flutter / Dart Obfuscation](#flutter-dart-obfuscation)
+- [research_sources.md](#research_sourcesmd)
+- [Flutter / Dart Obfuscation](#flutter--dart-obfuscation)
 - [Android Hardening](#android-hardening)
-- [R8 / Android Optimization](#r8-android-optimization)
+- [R8 / Android Optimization](#r8--android-optimization)
 - [Google Play Integrity](#google-play-integrity)
-- [Android Secure Storage / Crypto](#android-secure-storage-crypto)
+- [Android Secure Storage / Crypto](#android-secure-storage--crypto)
 - [Apple Security](#apple-security)
-- [App Attest / DeviceCheck](#app-attest-devicecheck)
+- [App Attest / DeviceCheck](#app-attest--devicecheck)
 - [Apple Payments](#apple-payments)
 - [macOS Security](#macos-security)
 - [Windows Security](#windows-security)
 - [Linux Security](#linux-security)
-- [Authentication / OAuth](#authentication-oauth)
+- [Authentication / OAuth](#authentication--oauth)
 - [Web Security](#web-security)
-- [Dependency / Supply Chain Security](#dependency-supply-chain-security)
+- [Dependency / Supply Chain Security](#dependency--supply-chain-security)
 - [Cryptography](#cryptography)
-- [OWASP / Industry Guidance](#owasp-industry-guidance)
+- [OWASP / Industry Guidance](#owasp--industry-guidance)
 
 ---
 

@@ -7,7 +7,7 @@
 - [50. Thread Safety](#50-thread-safety)
 - [51. CPU Oversubscription](#51-cpu-oversubscription)
 - [52. Error Handling](#52-error-handling)
-- [53. `errno`](#53-errno)
+- [53. `errno`](#53errno)
 - [54. Windows Last Error](#54-windows-last-error)
 - [55. Native Crashes](#55-native-crashes)
 - [56. Variadic Functions](#56-variadic-functions)

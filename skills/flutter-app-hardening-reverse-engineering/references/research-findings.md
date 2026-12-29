@@ -2,9 +2,9 @@
 
 ## Table of contents
 
-- [research_findings.md](#researchfindingsmd)
-- [Obsolete / Deprecated Guidance](#obsolete-deprecated-guidance)
-- [Official-Documentation Ambiguities / Limits](#official-documentation-ambiguities-limits)
+- [research_findings.md](#research_findingsmd)
+- [Obsolete / Deprecated Guidance](#obsolete--deprecated-guidance)
+- [Official-Documentation Ambiguities / Limits](#official-documentation-ambiguities--limits)
 - [Recommended Architecture Conclusions](#recommended-architecture-conclusions)
 
 ---

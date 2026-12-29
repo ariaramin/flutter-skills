@@ -1,6 +1,6 @@
 # API design and code quality
 
-Effective Dart distilled for public package APIs, plus analyzer/lint/format configuration. Strength labels per SKILL.md §1.
+Effective Dart distilled for public package APIs, plus analyzer/lint/format configuration.
 
 ## Public API surface rules (Effective Dart Design)
 

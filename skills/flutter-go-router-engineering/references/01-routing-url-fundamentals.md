@@ -2,11 +2,11 @@
 
 ## Contents
 
-- [go_router Engineering Skill for Flutter](#gorouter-engineering-skill-for-flutter)
+- [go_router Engineering Skill for Flutter](#go_router-engineering-skill-for-flutter)
   - [Purpose](#purpose)
     - [Evidence terminology](#evidence-terminology)
   - [When to Use This Skill](#when-to-use-this-skill)
-- [When NOT to Use go_router](#when-not-to-use-gorouter)
+- [When NOT to Use go_router](#when-not-to-use-go_router)
 - [Core Principles](#core-principles)
 - [Mental Model](#mental-model)
 - [Router Setup](#router-setup)

@@ -1,6 +1,6 @@
 # Plugins and platforms
 
-Plugin architecture, platform channels, Pigeon, federated plugins, and platform validation. Strength labels per SKILL.md §1.
+Plugin architecture, platform channels, Pigeon, federated plugins, and platform validation.
 
 ## Scaffolding
 

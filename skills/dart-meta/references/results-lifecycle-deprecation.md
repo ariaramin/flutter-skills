@@ -11,7 +11,7 @@ Use this reference for `@useResult`, `@awaitNotRequired`, Flutter lifecycle cont
 - [Flutter Lifecycle Override Example](#flutter-lifecycle-override-example)
 - [Internal APIs](#internal-apis)
 - [Deprecation](#deprecation)
-- [Prefer `@Deprecated(...)` With Migration Guidance](#prefer-deprecated-with-migration-guidance)
+- [Prefer `@Deprecated(...)` With Migration Guidance](#preferdeprecatedwith-migration-guidance)
 - [Targeted Deprecation](#targeted-deprecation)
 - [Deprecation Lints](#deprecation-lints)
 - [Testing Boundaries](#testing-boundaries)

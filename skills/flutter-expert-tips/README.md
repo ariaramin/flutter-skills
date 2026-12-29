@@ -28,6 +28,7 @@ flutter-expert-tips/
 │   ├── forms-accessibility-localization.md
 │   ├── platform-tooling-security.md
 │   ├── modernization-and-legacy.md
+│   ├── validation-sources.md
 │   └── source-map.md
 └── examples/
     ├── good-patterns.md

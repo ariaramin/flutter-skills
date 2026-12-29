@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-- [Flutter Application Hardening & Reverse-Engineering Resistance](#flutter-application-hardening-reverse-engineering-resistance)
+- [Flutter Application Hardening & Reverse-Engineering Resistance](#flutter-application-hardening--reverse-engineering-resistance)
 - [Security Reality](#security-reality)
 - [Security Boundaries](#security-boundaries)
 - [Threat Modeling Workflow](#threat-modeling-workflow)
@@ -48,7 +48,7 @@
 - [Android Screenshot Protection](#android-screenshot-protection)
 - [Android Deep Links](#android-deep-links)
 - [iOS Hardening](#ios-hardening)
-- [iOS Screenshot / Recording Handling](#ios-screenshot-recording-handling)
+- [iOS Screenshot / Recording Handling](#ios-screenshot--recording-handling)
 - [macOS Hardening](#macos-hardening)
 - [Windows Hardening](#windows-hardening)
 - [Linux Hardening](#linux-hardening)
